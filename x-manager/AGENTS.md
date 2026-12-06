@@ -40,6 +40,6 @@ X 계정의 게시물 작성, 예약 발행, 답글 관리를 자동화한다.
 
 형식이 가장 비슷한 계정: `@stats_feed`, `@charliebilello`, `@KobeissiLetter`, `@jburnmurdoch`, `@VoronoiApp`
 
-## 데이터 출처 후보
+## 뉴스·통계 소스
 
-한국은행 ECOS, KOSIS, OpenDART, FRED, World Bank, Our World in Data, Google Trends, 기업 IR 자료, 뉴스 API·RSS
+[SOURCES.md](SOURCES.md)를 본다.
