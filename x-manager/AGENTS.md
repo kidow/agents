@@ -40,6 +40,10 @@ X 계정의 게시물 작성, 예약 발행, 답글 관리를 자동화한다.
 
 형식이 가장 비슷한 계정: `@stats_feed`, `@charliebilello`, `@KobeissiLetter`, `@jburnmurdoch`, `@VoronoiApp`
 
+## 차트 이미지
+
+[chart-frame/](chart-frame/)에서 만든다. 포스트마다 `posts/<이름>.json`(제목·부제·출처·ztd charts 스펙)을 쓰고 `node render.mjs posts/<이름>.json`을 실행하면 `out/<이름>.png`(2400×1350)가 나온다. 색·폰트는 `theme.mjs` 한 곳에서 정해 틀과 차트에 함께 적용한다. 디자인 기준은 [DESIGN.md](DESIGN.md)를 본다.
+
 ## 뉴스·통계 소스
 
 [SOURCES.md](SOURCES.md)를 본다.
