@@ -6,8 +6,8 @@ X 계정의 게시물 작성, 예약 발행, 답글 관리를 자동화한다.
 
 ## 계정
 
-- 핸들: `@chart_duck` (https://x.com/chart_duck)
-- 표시 이름: `chartduck`
+- 핸들: `@oddduckcharts` (https://x.com/oddduckcharts)
+- 표시 이름: `Odd Duck` (괴짜를 뜻하는 관용구 "odd duck"에서 따옴)
 - 협업 문의 이메일: `thechartduck@gmail.com`
 - 타겟: 한국에 한정하지 않고 전 세계
 
