@@ -1,0 +1,37 @@
+{
+  "title": "South Korea: 34.9M driver's licenses, 26.5M vehicles",
+  "accent": "34.9M",
+  "subtitle": "Driver's license holders vs. registered motor vehicles, millions, year-end, 2016 – 2025",
+  "source": "Korean National Police Agency; MOLIT, via e-Narajipyo",
+  "note": "Vehicles exclude motorcycles",
+  "chart": {
+    "type": "line",
+    "data": [
+      { "year": "2016", "series": "Driver's licenses", "value": 31.19 },
+      { "year": "2017", "series": "Driver's licenses", "value": 31.665 },
+      { "year": "2018", "series": "Driver's licenses", "value": 32.161 },
+      { "year": "2019", "series": "Driver's licenses", "value": 32.649 },
+      { "year": "2020", "series": "Driver's licenses", "value": 33.19 },
+      { "year": "2021", "series": "Driver's licenses", "value": 33.729 },
+      { "year": "2022", "series": "Driver's licenses", "value": 34.133 },
+      { "year": "2023", "series": "Driver's licenses", "value": 34.436 },
+      { "year": "2024", "series": "Driver's licenses", "value": 34.707 },
+      { "year": "2025", "series": "Driver's licenses", "value": 34.936 },
+      { "year": "2016", "series": "Registered vehicles", "value": 21.8 },
+      { "year": "2017", "series": "Registered vehicles", "value": 22.53 },
+      { "year": "2018", "series": "Registered vehicles", "value": 23.2 },
+      { "year": "2019", "series": "Registered vehicles", "value": 23.68 },
+      { "year": "2020", "series": "Registered vehicles", "value": 24.37 },
+      { "year": "2021", "series": "Registered vehicles", "value": 24.91 },
+      { "year": "2022", "series": "Registered vehicles", "value": 25.5 },
+      { "year": "2023", "series": "Registered vehicles", "value": 25.95 },
+      { "year": "2024", "series": "Registered vehicles", "value": 26.3 },
+      { "year": "2025", "series": "Registered vehicles", "value": 26.515 }
+    ],
+    "encoding": { "x": "year", "y": "value", "series": "series" },
+    "options": {
+      "dots": true,
+      "format": { "decimals": 1, "suffix": "M" }
+    }
+  }
+}
